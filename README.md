@@ -1,24 +1,79 @@
-# Hi 👋, I'm Gemmadel  Medrano
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22Zarielle7010%22%2C%22name%22%3A%22%22%2C%22email%22%3A%22%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
-### A passionate developer from around the world
+<div align="center">
 
-- 🔭 I'm currently working on **IT SECURITY ASSOCIATION**
+<img src="https://github.com/Zarielle7010.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-- 🌱 I'm currently learning **OS , GITHUB AND PYTHON **
+# Hi there, I'm Your Name
 
-- 💬 Ask me about **IT AND CYBERSEC **
+**Your Name**
 
-- 📫 How to reach me **Zarielle7010@gmail.com**
+*ITSA Student*
 
-- 📝 I regularly write articles on **[https://www.linkedin.com/in/gemmadel-medrano-204b042a5/](https://www.linkedin.com/in/gemmadel-medrano-204b042a5/)**
+[![GITHUB](https://img.shields.io/badge/GITHUB-%40Zarielle7010-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zarielle7010)
 
-- 📄 Know about my experiences **[https://go.fliplink.me/view/9521968B-F554-420E-BFE1-377FD6A6E002](https://go.fliplink.me/view/9521968B-F554-420E-BFE1-377FD6A6E002)**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/Zarielle7010" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Zarielle7010" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
+## Professional Summary
 
+*Add your professional summary above to display it here.*
+
+---
+
+## Skills Learned
+
+*Select skills in the builder to display them here.*
+
+---
+
+## Course Portfolio
+
+<details>
+<summary><strong>Course 1: Networking I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 3: Operating Systems I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 4: Security I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 5: Server I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 6: Networking & Security I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+---
+
+<div align="center">
+<sub>Built with the <a href="https://mycceducation.azurewebsites.net">MyComputer Career Digital Portfolio Builder</a> · ITSA Program</sub>
+</div>
